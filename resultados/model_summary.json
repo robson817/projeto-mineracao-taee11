@@ -1,0 +1,145 @@
+{
+  "n_observations": 47,
+  "feature_columns": [
+    "current_ratio",
+    "debt_to_assets",
+    "debt_to_equity",
+    "net_margin",
+    "roa_quarter",
+    "roe_quarter",
+    "pe_annualized",
+    "ev_to_ebitda_annualized",
+    "dividend_yield_ttm",
+    "net_debt_to_ebitda"
+  ],
+  "n_train": 37,
+  "n_test": 10,
+  "class_counts": {
+    "0": 15,
+    "1": 32
+  },
+  "train_class_counts": {
+    "0": 10,
+    "1": 27
+  },
+  "test_class_counts": {
+    "0": 5,
+    "1": 5
+  },
+  "cv_f1_mean": {
+    "baseline_majoritaria": 0.8470588235294118,
+    "regressao_logistica": 0.35555555555555557,
+    "arvore_decisao": 0.5281385281385281
+  },
+  "cv_f1_by_fold": {
+    "baseline_majoritaria": [
+      0.8,
+      0.9411764705882353,
+      0.8
+    ],
+    "regressao_logistica": [
+      0.0,
+      0.4,
+      0.6666666666666666
+    ],
+    "arvore_decisao": [
+      0.0,
+      0.8571428571428571,
+      0.7272727272727273
+    ]
+  },
+  "selected_model": "baseline_majoritaria",
+  "test_metrics": {
+    "baseline_majoritaria": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "precision_alta": 0.5,
+      "recall_alta": 1.0,
+      "f1_alta": 0.6666666666666666
+    },
+    "regressao_logistica": {
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6,
+      "precision_alta": 0.5555555555555556,
+      "recall_alta": 1.0,
+      "f1_alta": 0.7142857142857143
+    },
+    "arvore_decisao": {
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6000000000000001,
+      "precision_alta": 0.5714285714285714,
+      "recall_alta": 0.8,
+      "f1_alta": 0.6666666666666666
+    }
+  },
+  "confusion_matrices": {
+    "baseline_majoritaria": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "regressao_logistica": [
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "arvore_decisao": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "feature_set_comparison": {
+    "current_six": {
+      "feature_columns": [
+        "current_ratio",
+        "debt_to_assets",
+        "debt_to_equity",
+        "net_margin",
+        "roa_quarter",
+        "roe_quarter"
+      ],
+      "selected_model": "baseline_majoritaria",
+      "cv_f1_mean": {
+        "baseline_majoritaria": 0.8470588235294118,
+        "regressao_logistica": 0.48888888888888893,
+        "arvore_decisao": 0.4945054945054945
+      }
+    },
+    "extended_ten": {
+      "feature_columns": [
+        "current_ratio",
+        "debt_to_assets",
+        "debt_to_equity",
+        "net_margin",
+        "roa_quarter",
+        "roe_quarter",
+        "pe_annualized",
+        "ev_to_ebitda_annualized",
+        "dividend_yield_ttm",
+        "net_debt_to_ebitda"
+      ],
+      "selected_model": "baseline_majoritaria",
+      "cv_f1_mean": {
+        "baseline_majoritaria": 0.8470588235294118,
+        "regressao_logistica": 0.35555555555555557,
+        "arvore_decisao": 0.5281385281385281
+      }
+    }
+  }
+}
