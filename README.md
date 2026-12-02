@@ -2,6 +2,12 @@
 
 Desenvolvi este projeto final para a disciplina ISW-039 — Mineração de Dados (DSM/Fatec Indaiatuba).
 
+## Equipe
+
+- ERIC VINICIUS DA SILVA MENEGON
+- GRAZIELLA SOUZA
+- ROBSON ALAN MANTOVANI
+
 ## Pergunta de pesquisa
 
 Neste trabalho, investiguei se os indicadores fundamentalistas publicados pela Taesa ajudam a classificar se o retorno total da TAEE11 será positivo nos próximos três meses.

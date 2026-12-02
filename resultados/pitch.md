@@ -2,6 +2,8 @@
 
 Projeto final · Mineração de Dados · Fatec Indaiatuba
 
+**Equipe:** ERIC VINICIUS DA SILVA MENEGON · GRAZIELLA SOUZA · ROBSON ALAN MANTOVANI
+
 ---
 
 # 1. Problema

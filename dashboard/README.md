@@ -2,6 +2,8 @@
 
 Desenvolvi este painel em Streamlit para explorar a base trimestral, visualizar o retorno total futuro e comparar as métricas dos modelos avaliados.
 
+**Equipe:** ERIC VINICIUS DA SILVA MENEGON, GRAZIELLA SOUZA e ROBSON ALAN MANTOVANI.
+
 Na raiz do projeto:
 
 ```bash

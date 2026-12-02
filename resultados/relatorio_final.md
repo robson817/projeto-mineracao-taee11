@@ -4,6 +4,12 @@
 **Curso:** Desenvolvimento de Software Multiplataforma — Fatec Indaiatuba  
 **Etapa:** AT5 — Projeto Final + Pitch
 
+**Equipe:**
+
+- ERIC VINICIUS DA SILVA MENEGON
+- GRAZIELLA SOUZA
+- ROBSON ALAN MANTOVANI
+
 ## Resumo executivo
 
 Neste trabalho, investigo se os indicadores fundamentalistas divulgados pela Transmissora Aliança de Energia Elétrica S.A. (Taesa) ajudam a classificar o retorno total futuro de TAEE11 como positivo ou não positivo. Para isso, combinei ITRs consolidados da CVM com o histórico de fechamentos brutos e ajustados e os proventos da TAEE11.SA no Yahoo Finance.

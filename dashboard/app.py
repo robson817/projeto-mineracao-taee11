@@ -75,7 +75,8 @@ st.set_page_config(
 st.title("TAEE11 | Indicadores fundamentalistas e retorno futuro")
 st.caption(
     "Projeto acadêmico de Mineração de Dados · retorno total em 63 pregões "
-    "após a divulgação do ITR"
+    "após a divulgação do ITR · ERIC VINICIUS DA SILVA MENEGON, "
+    "GRAZIELLA SOUZA e ROBSON ALAN MANTOVANI"
 )
 
 try:
